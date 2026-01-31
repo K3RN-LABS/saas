@@ -1,0 +1,15 @@
+{
+  "patterns": [
+    {
+      "name": "email",
+      "regex": "[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,}",
+      "flags": "i"
+    },
+    {
+      "name": "api_key",
+      "regex": "(sk|rk|pk)_[A-Za-z0-9]{16,}",
+      "flags": "i"
+    }
+  ],
+  "replacement": "[REDACTED]"
+}

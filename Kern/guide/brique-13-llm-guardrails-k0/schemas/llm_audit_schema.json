@@ -1,0 +1,17 @@
+{
+  "audit_id": "uuid",
+  "timestamp": "ISO8601",
+  "project_id": "uuid",
+  "session_id": "uuid",
+  "expert_id": "string",
+  "prompt_id": "string",
+  "prompt_version": "string",
+  "prompt_hash": "sha256",
+  "input_redacted": "string",
+  "output_raw": "string",
+  "tokens": {
+    "input": "int",
+    "output": "int"
+  },
+  "latency_ms": "int"
+}

@@ -1,0 +1,26 @@
+{
+  "event_id": "evt_000001",
+  "timestamp": "ISO8601",
+  "lab": "k0",
+  "project_id": "uuid",
+  "session_id": "uuid|null",
+  "actor": {
+    "type": "user|system|llm",
+    "id": "uuid|string",
+    "role": "owner|collaborator|viewer|null"
+  },
+  "event_type": "ingest|llm_response|cortex_upsert|layer_transition|score_update|decision_created|contradiction_detected|validation",
+  "payload": "json",
+  "source_refs": [
+    {
+      "kind": "db",
+      "table": "string",
+      "id": "uuid"
+    },
+    {
+      "kind": "file",
+      "path": "string"
+    }
+  ],
+  "hash": "sha256(event_canonical_json)"
+}

@@ -1,0 +1,23 @@
+name: Golden Export Regression
+
+on:
+  workflow_dispatch:
+
+jobs:
+  golden:
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: npm ci
+      - run: python3 --version
+      - run: |
+          echo "TODO: apply seeds/seed.sql in Supabase (manual or via psql)"
+          echo "TODO: run export_zip_master.ts for seed projectId"
+          echo "TODO: run verify and compare_export.py"
+      - run: echo "Golden workflow template ready. Wire Supabase seeding + exporter execution."

@@ -1,0 +1,23 @@
+{
+  "lab": "k0",
+  "version": "v1",
+  "outputs": {
+    "cortex": {
+      "facts": "02_CORTEX/facts.json",
+      "structures": "02_CORTEX/structures.json",
+      "decisions": "02_CORTEX/decisions.json",
+      "hypotheses": "02_CORTEX/hypotheses.json",
+      "contradictions": "02_CORTEX/contradictions.json",
+      "history": "02_CORTEX/history.json"
+    },
+    "artefacts": {
+      "brief_md": "06_LABS/k0/artefacts/brief.md",
+      "score_json": "06_LABS/k0/artefacts/score.json"
+    },
+    "decisions": {
+      "index": "06_LABS/k0/decisions/decisions_index.json",
+      "objects_dir": "06_LABS/k0/decisions/decision_objects/"
+    },
+    "proofs_dir": "06_LABS/k0/proofs/"
+  }
+}

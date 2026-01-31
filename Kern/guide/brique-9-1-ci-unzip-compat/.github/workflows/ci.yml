@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare CI workspace
+        run: |
+          mkdir -p _ci_workspace/Kern/guide
+          for z in Kern/guide/*.zip; do
+            [ -f "$z" ] || continue
+            unzip -o "$z" -d _ci_workspace/Kern/guide
+          done
+
+  verify:
+    runs-on: ubuntu-latest
+    needs: prepare
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare CI workspace
+        run: |
+          mkdir -p _ci_workspace/Kern/guide
+          for z in Kern/guide/*.zip; do
+            [ -f "$z" ] || continue
+            unzip -o "$z" -d _ci_workspace/Kern/guide
+          done
+      - run: chmod +x _ci_workspace/Kern/guide/brique-5-verify-policy-engine/run_verify.sh
+      - run: |
+          _ci_workspace/Kern/guide/brique-5-verify-policy-engine/run_verify.sh             _ci_workspace/Kern/guide/brique-4-zip-master-guide-v1_1-industrial/zip-master-template             industrial
+
+  rules_compile:
+    runs-on: ubuntu-latest
+    needs: prepare
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare CI workspace
+        run: |
+          mkdir -p _ci_workspace/Kern/guide
+          for z in Kern/guide/*.zip; do
+            [ -f "$z" ] || continue
+            unzip -o "$z" -d _ci_workspace/Kern/guide
+          done
+      - run: |
+          python3 _ci_workspace/Kern/guide/brique-8-rules-compiler/compiler/run_compile.py             Kern/guide/Rules             _ci_workspace/Kern/guide/brique-8-rules-compiler/compiler/mapping.json             _ci_workspace/Kern/guide/brique-8-rules-compiler/compiler/outputs

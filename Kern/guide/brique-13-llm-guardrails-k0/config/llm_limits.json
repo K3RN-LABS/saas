@@ -1,0 +1,11 @@
+{
+  "provider": "single",
+  "token_budgets": {
+    "per_session": 20000,
+    "per_project_daily": 100000
+  },
+  "rate_limit": {
+    "per_minute": 30,
+    "burst": 10
+  }
+}

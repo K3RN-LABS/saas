@@ -1,0 +1,19 @@
+{
+  "name": "default",
+  "rules": [
+    {
+      "id": "struct_present",
+      "description": "structure zip master minimale",
+      "severity": "error",
+      "check": "structure",
+      "enforcement": "stop"
+    },
+    {
+      "id": "manifest_present",
+      "description": "manifest requis",
+      "severity": "error",
+      "check": "manifest",
+      "enforcement": "stop"
+    }
+  ]
+}

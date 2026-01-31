@@ -1,0 +1,37 @@
+{
+  "lab": "k0",
+  "version": "v1",
+  "inputs": {
+    "user_text": {
+      "type": "string",
+      "required": false
+    },
+    "files": {
+      "types_allowed": [
+        "txt",
+        "md",
+        "json"
+      ],
+      "required": false
+    },
+    "voice": {
+      "type": "file",
+      "required": false,
+      "note": "accepted if transcribed to text before ingestion"
+    },
+    "links": {
+      "type": "array",
+      "items": "url",
+      "required": false
+    }
+  },
+  "constraints": {
+    "locale_default": "fr-FR",
+    "region_scope": "eu",
+    "layer_model": [
+      "brut",
+      "interprete",
+      "valide"
+    ]
+  }
+}

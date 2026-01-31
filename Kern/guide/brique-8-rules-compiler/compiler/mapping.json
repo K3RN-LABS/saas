@@ -1,0 +1,16 @@
+{
+  "defaults": {
+    "severity": "warn",
+    "enforcement": "report"
+  },
+  "exceptions": {
+    "REMOTE_ACCESS_GATE": {
+      "checks": [
+        "structure",
+        "manifest",
+        "hashes",
+        "decision_chain"
+      ]
+    }
+  }
+}

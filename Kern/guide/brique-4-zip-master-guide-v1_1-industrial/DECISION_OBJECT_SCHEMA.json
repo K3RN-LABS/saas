@@ -1,0 +1,16 @@
+{
+  "decision_id": "dec_0001",
+  "scope": "k0",
+  "type": "validation|selection|configuration|override",
+  "author": "user_uuid",
+  "context_snapshot_hash": "sha256:<hash>",
+  "rationale": "string (court, explicite)",
+  "timestamp": "ISO8601",
+  "impact": [
+    "cortex",
+    "score",
+    "execution_plan",
+    "labs_next"
+  ],
+  "reversible": false
+}

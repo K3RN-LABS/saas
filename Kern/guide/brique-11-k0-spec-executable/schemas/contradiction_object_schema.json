@@ -1,0 +1,25 @@
+{
+  "contradiction_id": "ctr_0001",
+  "scope": "k0",
+  "status": "open|resolved",
+  "statement_a": {
+    "node_id": "uuid|null",
+    "text": "string",
+    "layer": "brut|interprete|valide"
+  },
+  "statement_b": {
+    "node_id": "uuid|null",
+    "text": "string",
+    "layer": "brut|interprete|valide"
+  },
+  "detected_by": {
+    "type": "llm|user|system",
+    "id": "string"
+  },
+  "timestamp": "ISO8601",
+  "resolution": {
+    "resolved_by": "uuid|null",
+    "timestamp": "ISO8601|null",
+    "note": "string|null"
+  }
+}

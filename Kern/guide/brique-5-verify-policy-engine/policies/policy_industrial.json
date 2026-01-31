@@ -1,0 +1,40 @@
+{
+  "name": "industrial",
+  "rules": [
+    {
+      "id": "struct_present",
+      "description": "structure zip master minimale",
+      "severity": "block",
+      "check": "structure",
+      "enforcement": "stop"
+    },
+    {
+      "id": "manifest_valid",
+      "description": "manifest valide",
+      "severity": "block",
+      "check": "manifest",
+      "enforcement": "stop"
+    },
+    {
+      "id": "hashes_self",
+      "description": "hashes.json auto-coherent",
+      "severity": "block",
+      "check": "hashes",
+      "enforcement": "stop"
+    },
+    {
+      "id": "decision_chain",
+      "description": "decision chain coherente",
+      "severity": "block",
+      "check": "decision_chain",
+      "enforcement": "stop"
+    },
+    {
+      "id": "pr_sequence",
+      "description": "pr sequence contractuelle si build actif",
+      "severity": "warn",
+      "check": "pr_sequence",
+      "enforcement": "report"
+    }
+  ]
+}

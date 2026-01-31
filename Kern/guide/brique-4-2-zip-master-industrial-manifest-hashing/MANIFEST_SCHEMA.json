@@ -1,0 +1,27 @@
+{
+  "zip_master_version": "v1.1-industrial",
+  "generated_at": "ISO8601",
+  "project_id": "uuid",
+  "locale": "fr-FR",
+  "region_scope": "eu",
+  "compat": {
+    "k3rn_min": "1.0.0",
+    "k3rn_max": "1.x"
+  },
+  "labs_order": [
+    "k0",
+    "k1"
+  ],
+  "rules_loaded": [
+    "REMOTE_ACCESS_GATE@v1.4"
+  ],
+  "execution_modes": [
+    "ai_dev",
+    "human_dev"
+  ],
+  "hashing": {
+    "algorithm": "sha256",
+    "hashes_file": "99_PROOFS/hashes.json",
+    "decision_chain_file": "03_DECISIONS/decision_chain.json"
+  }
+}
