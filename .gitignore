@@ -9,6 +9,10 @@ Thumbs.db
 
 # Node
 node_modules/
+packages/*/dist/
+
+# Supabase
+supabase/.temp/
 
 # Python
 __pycache__/
